@@ -1,0 +1,10 @@
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\bin\Debug\MidT.exe.config
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\bin\Debug\MidT.exe
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\bin\Debug\MidT.pdb
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\obj\Debug\MidT.csproj.AssemblyReference.cache
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\obj\Debug\MidT.Form1.resources
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\obj\Debug\MidT.Properties.Resources.resources
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\obj\Debug\MidT.csproj.GenerateResource.cache
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\obj\Debug\MidT.csproj.CoreCompileInputs.cache
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\obj\Debug\MidT.exe
+C:\Users\NRD\Desktop\Multi-tier Midterm\MidT\MidT\obj\Debug\MidT.pdb
